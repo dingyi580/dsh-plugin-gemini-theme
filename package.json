@@ -2,7 +2,13 @@
   "name": "dsh-plugin-gemini-theme",
   "version": "0.1.0",
   "description": "A Gemini-styled skin for the DeepSeek Harness web client: one stylesheet layered over the --dsw-* tokens, no DOM of its own",
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "theme", "gemini"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "theme",
+    "gemini"
+  ],
   "license": "MIT",
   "type": "module",
   "main": "index.js",
@@ -11,7 +17,12 @@
     "./client": "./client.js",
     "./package.json": "./package.json"
   },
-  "files": ["index.js", "client.js", "cordis.patch.yml", "README.md"],
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -20,5 +31,14 @@
       "inject": [],
       "platform": "web"
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dingyi580/dsh-plugin-gemini-theme.git"
+  },
+  "homepage": "https://github.com/dingyi580/dsh-plugin-gemini-theme#readme",
+  "bugs": {
+    "url": "https://github.com/dingyi580/dsh-plugin-gemini-theme/issues"
+  },
+  "author": "dingyi580"
 }
