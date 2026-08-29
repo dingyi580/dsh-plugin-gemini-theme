@@ -1,0 +1,7 @@
+# Layer applied when a profile lists this bundle. The row goes into the web
+# surface's client plugin list, right where the stock theme sits: this skin
+# layers over ui-theme's --dsw-* tokens, and every feature package's CSS module
+# still mounts after it (which is why the sheet's rules carry !important).
+- insert:
+    - id: gemini-theme
+      name: dsh-plugin-gemini-theme
