@@ -45,6 +45,18 @@ Anything needing new DOM is out of scope for a stylesheet and is not here:
 - The sidebar opens in whatever state the client decides; the skin does not change its boot posture or width.
 - No top progress bar during a turn — that needs a DOM signal the client does not publish.
 
+## Development
+
+`src/gemini-theme.css` is the only file to edit — a readable stylesheet. `client.js` is a build artifact and is never edited by hand:
+
+```sh
+npm run build   # zero dependencies; regenerates client.js from src/ + client.template.js
+```
+
+`client.template.js` holds the loader wrapper and the mount logic. CI fails if `client.js` drifts out of sync with the sources.
+
+The stylesheet was recovered from the published bundle, so the comments that documented individual values did not survive. If you still have the original `gemini-theme.css` with its comments, dropping it in as `src/gemini-theme.css` and rebuilding is all it takes.
+
 ## License
 
 MIT

@@ -42,5 +42,8 @@
   "bugs": {
     "url": "https://github.com/dingyi580/dsh-plugin-gemini-theme/issues"
   },
-  "author": "dingyi580"
+  "author": "dingyi580",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
 }
