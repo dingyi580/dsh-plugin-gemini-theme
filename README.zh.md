@@ -45,6 +45,18 @@ dsh plugin --profile web remove dsh-plugin-gemini-theme
 - 侧栏以客户端决定的状态打开;皮肤不改变它的启动姿态和宽度。
 - 生成回复时没有顶部进度条——那需要客户端并未发布的 DOM 信号。
 
+## 参与开发
+
+唯一需要改的文件是 `src/gemini-theme.css`——可读的样式源码。`client.js` 是构建产物，不要手改：
+
+```sh
+npm run build   # 零依赖；从 src/ + client.template.js 重新生成 client.js
+```
+
+`client.template.js` 是加载器外壳和挂载逻辑。CI 会检查 `client.js` 与源码同步，漂移则失败。
+
+样式源码是从已发布的压缩包里还原的，原本记录每个数值出处的注释没能留下来。如果你手上还有带注释的原始 `gemini-theme.css`，直接替换 `src/gemini-theme.css` 重新构建即可。
+
 ## 许可证
 
 MIT
