@@ -234,7 +234,7 @@ button[class*=_newSession]:not([class*=_collapsed] *):hover {
   font-weight: 500!important
 }
 
-[class*=_headline] {
+[data-phase=hero] [class*=_headline] {
   letter-spacing: -.5px!important;
   font-size: 40px!important;
   font-weight: 400!important;
